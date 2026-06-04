@@ -33,7 +33,7 @@ class Fausty extends StatelessWidget {
                 children: [
                 CircleAvatar(
 
-                  child: Text("GKA", style: TextStyle(
+                  child: Text("GKAj", style: TextStyle(
                     color: Colors.white ,
                   ),),
                   radius: 40,
