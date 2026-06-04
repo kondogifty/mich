@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "894566323562",
+    "project_id": "giftykondopotsec",
+    "storage_bucket": "giftykondopotsec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:894566323562:android:5e394744a8c39c19440113",
+        "android_client_info": {
+          "package_name": "com.example.mich"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAMqgyyVBzWuEj4fNgAWU4w5sxAmVjyTtw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

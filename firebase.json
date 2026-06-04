@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "giftykondopotsec",
+          "appId": "1:894566323562:android:5e394744a8c39c19440113",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "giftykondopotsec",
+          "configurations": {
+            "android": "1:894566323562:android:5e394744a8c39c19440113",
+            "ios": "1:894566323562:ios:3b1bc576d997ae56440113",
+            "macos": "1:894566323562:ios:3b1bc576d997ae56440113",
+            "web": "1:894566323562:web:a6fb6449cb326f09440113",
+            "windows": "1:894566323562:web:25af7582312c23e7440113"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}
